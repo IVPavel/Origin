@@ -8,7 +8,6 @@ A lightweight, **RealityKit**-powered Swift package that brings Xcode's "Debug V
 - **View Hierarchy Inspector**: Browse through your view hierarchy in a navigable list.
 - **3D Visualization**: Explore view layers in 3D space.
 - **Real-time Metadata**: View frame, bounds, and zPosition for each view.
-- **Floating Access**: Toggle the inspector via a persistent button overlay.
 
 ## Requirements
 - **iOS**: 18.0+
